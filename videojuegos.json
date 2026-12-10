@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nombre": "The Legend of Zelda: Breath of the Wild", "plataforma": "Nintendo Switch - Fisico", "precio": 59.99 },
+  { "id": 2, "nombre": "God of War Ragnarok", "plataforma": "PS5 - Digital", "precio": 69.99 },
+  { "id": 3, "nombre": "Minecraft", "plataforma": "PC - Codigo", "precio": 29.99 },
+  { "id": 4, "nombre": "Grand Theft Auto V", "plataforma": "Xbox Series X - Fisico", "precio": 39.99 },
+  { "id": 5, "nombre": "Elden Ring", "plataforma": "PC - Steam", "precio": 59.99 },
+  { "id": 6, "nombre": "Mario Kart 8 Deluxe", "plataforma": "Nintendo Switch - Fisico", "precio": 54.99 },
+  { "id": 7, "nombre": "Red Dead Redemption 2", "plataforma": "PS4 - Fisico", "precio": 44.99 },
+  { "id": 8, "nombre": "EA Sports FC 25", "plataforma": "PS5 - Digital", "precio": 69.99 },
+  { "id": 9, "nombre": "Cyberpunk 2077", "plataforma": "PC - GOG", "precio": 49.99 },
+  { "id": 10, "nombre": "Hollow Knight", "plataforma": "Nintendo Switch - Digital", "precio": 14.99 }
+]
