@@ -1,0 +1,6 @@
+{
+  "tipoArchivo": "JSON",
+  "nombreArchivo": "videojuegos.json",
+  "tipoSalida": "HTML",
+  "nombreArchivoHTML": "salida.html"
+}
