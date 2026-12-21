@@ -1,0 +1,16 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: docker-juegos-mysql
+    environment:
+      - MYSQL_DATABASE=juegosdb
+      - MYSQL_ROOT_PASSWORD=admin
+      - MYSQL_USER=admin
+      - MYSQL_PASSWORD=admin
+    ports:
+      - "3309:3306"
+    volumes:
+      - juegos_data:/var/lib/mysql
+
+volumes:
+  juegos_data:

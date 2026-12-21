@@ -1,6 +1,12 @@
 {
-  "tipoArchivo": "JSON",
+  "tipoArchivo": "DB",
   "nombreArchivo": "videojuegos.json",
-  "tipoSalida": "HTML",
-  "nombreArchivoHTML": "salida.html"
+  "tipoSalida": "VENTANA",
+  "nombreArchivoHTML": "salida.html",
+  "tituloVentana": "Inventario de Videojuegos",
+  "largoVentana": 850,
+  "altoVentana": 350,
+  "DB_Database": "jdbc:mysql://localhost:3309/juegosdb",
+  "DB_User": "admin",
+  "DB_Password": "admin"
 }
