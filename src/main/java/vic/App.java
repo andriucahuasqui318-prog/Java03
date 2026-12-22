@@ -18,7 +18,7 @@ public class App {
             VideojuegoRepositorio repo = VideojuegoRepositorioFactory.get(config);
             List<Videojuego> lista = repo.getAll();
 
-            VideojuegoSalida salida = VideojuegoSalidaFactory.get(config);
+            VideojuegoSalida salida = VideojuegoSalidaFactory.get(config, repo);
             salida.show(lista);
 
         } catch (Exception e) {
